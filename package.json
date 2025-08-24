@@ -1,0 +1,43 @@
+{
+  "name": "julian-mcp",
+  "version": "1.0.0",
+  "description": "Julian lib. MCP.",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build-watch": "tsc -w",
+    "test": "node --experimental-vm-modules --inspect-brk ./node_modules/jest/bin/jest.js",
+    "prepublishOnly": "npm run build",
+    "pub": "npm publish --access public"
+  },
+  "peerDependencies": {
+    "@priolo/julian": "file://C:/Users/ivano.iorio/Documents/julian"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.16.0",
+    "@types/node-fetch": "^2.6.12",
+    "json-schema-to-zod": "^2.6.1",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.25.76",
+    "zod-to-json-schema": "^3.24.6"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.10.2",
+    "jest": "^30.0.4",
+    "ts-jest": "^29.4.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
